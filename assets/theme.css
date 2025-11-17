@@ -1,0 +1,79 @@
+/* =========================================================
+   Luna Heal Room - theme.css
+   ※ Streamlitテーマを上書きする軽量CSS
+   ========================================================= */
+
+/* ▼ アプリ全体の余白調整 */
+.stApp {
+    padding-top: 12px !important;
+}
+
+/* ▼ カード共通スタイル（ライト/ダーク共通） */
+.luna-card {
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+
+/* ▼ タイトル */
+.luna-title {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* ▼ ライトテーマ（Streamlitのlightを上書き）*/
+[data-base-theme="light"] .stApp {
+    background: #ffffff !important;
+}
+[data-base-theme="light"] body, 
+[data-base-theme="light"] .block-container {
+    color: #111827 !important;
+}
+[data-base-theme="light"] .luna-card {
+    background: #ffffff !important;
+    border: 1px solid #e5e7eb !important;
+}
+[data-base-theme="light"] .luna-title {
+    color: #111827 !important;
+}
+[data-base-theme="light"] a {
+    color: #2563eb !important;
+}
+
+/* ▼ ダークテーマ */
+[data-base-theme="dark"] .stApp {
+    background: #0f172a !important;
+}
+[data-base-theme="dark"] body, 
+[data-base-theme="dark"] .block-container {
+    color: #e5e7eb !important;
+}
+[data-base-theme="dark"] .luna-card {
+    background: #111827 !important;
+    border: 1px solid #1f2937 !important;
+}
+[data-base-theme="dark"] .luna-title {
+    color: #e5e7eb !important;
+}
+[data-base-theme="dark"] a {
+    color: #93c5fd !important;
+}
+
+/* ▼ フォーム系の色薄くなる問題対策（ライト） */
+[data-base-theme="light"] label,
+[data-base-theme="light"] .stRadio,
+[data-base-theme="light"] .stSelectbox,
+[data-base-theme="light"] .stTextInput,
+[data-base-theme="light"] .stSlider {
+    color: #111827 !important;
+}
+
+/* ▼ フォーム系（ダーク） */
+[data-base-theme="dark"] label,
+[data-base-theme="dark"] .stRadio,
+[data-base-theme="dark"] .stSelectbox,
+[data-base-theme="dark"] .stTextInput,
+[data-base-theme="dark"] .stSlider {
+    color: #e5e7eb !important;
+}
